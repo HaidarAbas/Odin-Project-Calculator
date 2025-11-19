@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+}
+
+#main-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background-color:#f5e5e5;
+}
+
+#div-calc-body {
+    display: flex;
+    width: 510px;
+    height: 600px;
+    padding: 20px;
+    border: solid purple;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#div-screen {
+    display: flex;
+    width: inherit;
+    height: 90px;
+    padding: 10px;
+    border: thin solid black;
+    justify-content: right;
+    flex-direction: column;
+}
+
+#p-UI {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 600;
+    font-size: 50px;
+    color: #f5c19e;
+    align-self: flex-end;
+    margin: 0;
+    width: inherit;
+    text-align: end;
+    overflow: hidden;
+}
+
+#p-recent {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 600;
+    font-size: 15px;
+    color: #e0aed4;
+    align-self: flex-start;
+    margin: 0;
+    width: inherit;
+    overflow: hidden;
+}
+
+#div-keys {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: inherit;
+}
+
+#div-numpad {
+    display: flex;
+    flex-wrap: wrap;
+    flex: 1 1 25%;
+    height: 400px;
+    justify-content: space-around;
+    align-content: space-between;
+}
+
+#div-oppad {
+    display: flex;
+    flex: 1 1 10%;
+    flex-direction: column;
+    flex-wrap: wrap;
+    height: 400px;
+    justify-content: space-between;
+    align-content: space-around;
+}
+
+#div-calc-body button {
+    width: 80px;
+    height: 90px;
+    background: #f2c5d3;
+    box-shadow: -2px 2px 4px #e0aed4;
+    border-radius: 5px;
+    border-style: none;
+    transition: background 0.5s ease-out;
+}
+
+#div-calc-body button:hover {
+    background: #fff4c2;
+}
+
+#div-calc-body button:active {
+    border: thick inset rosybrown;
+}
+
+.tab {
+    overflow: hidden;
+    height: 640px;
+    width: 300px;
+    margin-right: 20px;
+    border: 1px solid;
+}
+
+.tab button {
+    background-color: cornsilk;
+    float: left;
+    border-style: none;
+    font-size: large;
+    font-weight: bold;
+    color:hotpink;
+    transition: background-color 0.3s ease-out;
+}
+
+.tab button:hover {
+    background-color: #f2c5d3;
+}
+
+.tab button.active {
+    background-color: grey;
+}
+
+.tabContent {
+    display: none;
+    padding: 20px;
+    height: 578px;
+    font-family: "IBM Plex Mono", monospace;
+    overflow: auto;
+}
