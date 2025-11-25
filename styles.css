@@ -1,3 +1,14 @@
+:root {
+    --main-bg-image: url("./background_images/pink_vanilla_ice.png");
+    --bg-repeat: round;
+    --main-bg-color: #f5e5e5;
+    --button-color: #f2c5d3;
+    --button-hover-color: #f9d1be;
+    --calc-font-color: #f5c19e;
+    --border-color: #e0aed4;
+    --screen-border-color: #cc6ab5;
+}
+
 body {
     margin: 0;
 }
@@ -8,7 +19,9 @@ body {
     justify-content: center;
     height: 100vh;
     margin: 0;
-    background-color:#f5e5e5;
+    background-image: var(--main-bg-image);
+    background-repeat: var(--bg-repeat);
+    background-color: var(--main-bg-color);
 }
 
 #div-calc-body {
@@ -16,9 +29,10 @@ body {
     width: 510px;
     height: 600px;
     padding: 20px;
-    border: solid purple;
+    border: solid var(--border-color);
     flex-wrap: wrap;
     justify-content: center;
+    background-color: whitesmoke;
 }
 
 #div-screen {
@@ -26,16 +40,17 @@ body {
     width: inherit;
     height: 90px;
     padding: 10px;
-    border: thin solid black;
+    border: solid var(--screen-border-color);
     justify-content: right;
     flex-direction: column;
+    border-radius: 10px;
 }
 
 #p-UI {
     font-family: "IBM Plex Mono", monospace;
     font-weight: 600;
     font-size: 50px;
-    color: #f5c19e;
+    color: var(--calc-font-color);
     align-self: flex-end;
     margin: 0;
     width: inherit;
@@ -47,7 +62,7 @@ body {
     font-family: "IBM Plex Mono", monospace;
     font-weight: 600;
     font-size: 15px;
-    color: #e0aed4;
+    color: var(--calc-font-color);
     align-self: flex-start;
     margin: 0;
     width: inherit;
@@ -76,14 +91,14 @@ body {
     flex-direction: column;
     flex-wrap: wrap;
     height: 400px;
-    justify-content: space-between;
-    align-content: space-around;
+    align-content: space-evenly;
+    gap: 13px 0px;
 }
 
 #div-calc-body button {
     width: 80px;
     height: 90px;
-    background: #f2c5d3;
+    background: var(--button-color);
     box-shadow: -2px 2px 4px #e0aed4;
     border-radius: 5px;
     border-style: none;
@@ -91,7 +106,7 @@ body {
 }
 
 #div-calc-body button:hover {
-    background: #fff4c2;
+    background: var(--button-hover-color);
 }
 
 #div-calc-body button:active {
@@ -103,11 +118,12 @@ body {
     height: 640px;
     width: 300px;
     margin-right: 20px;
-    border: 1px solid;
+    border: solid var(--border-color);
+    background-color: whitesmoke;
 }
 
 .tab button {
-    background-color: cornsilk;
+    background-color: var(--button-color);
     float: left;
     border-style: none;
     font-size: large;
@@ -117,11 +133,11 @@ body {
 }
 
 .tab button:hover {
-    background-color: #f2c5d3;
+    background-color: var(--button-hover-color);
 }
 
 .tab button.active {
-    background-color: grey;
+    background-color: var(--button-hover-color);
 }
 
 .tabContent {
@@ -129,5 +145,18 @@ body {
     padding: 20px;
     height: 578px;
     font-family: "IBM Plex Mono", monospace;
+    font-size: 15px;
     overflow: auto;
+}
+
+#div-theme-menu {
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+    height: 640px;
+    font-family: "IBM Plex Mono", monospace;
+}
+
+#select-themes {
+    font-family: "IBM Plex Mono", monospace;
 }

@@ -19,19 +19,20 @@
             </div>
             <div id="div-desc" class="tabContent">
                 <p>This is a calculator capable of performing basic functions. Use the mouse to select
-                the keys and click on "=" to display the result. Select the history tab to view your
-                inputs from this session.</p>
+                the keys and click on "=" to display the result.<br>Select the history tab to view your
+                previous calculations from this session.</p>
                 <p><b>Legend:</b></p>
                 <p>= : equals</p>
                 <p><b>.</b> : decimal point</p>
+                <p>+/- : convert to positive/negative</p>
                 <p>+ : add</p>
                 <p>- : subtract</p>
                 <p>x : multiply</p>
                 <p>/ : divide</p>
+                <p><- : erase last input</p>
                 <p>AC : clear all</p>
             </div>
             <div id="div-history" class="tabContent">
-                
             </div>
         </div>
         <div id="div-calc-body">
@@ -43,6 +44,15 @@
                 <div id="div-numpad"></div>
                 <div id="div-oppad"></div>
             </div>
+        </div>
+        <div id="div-theme-menu">
+            <label for="select-themes">Theme select:</label>
+            <select name="themes" id="select-themes" autocomplete="off">
+                <option value="pinkVanilla" selected>Pink Vanilla</option>
+                <option value="matcha">Matcha</option>
+                <option value="bubblegum">Bubblegum Dream</option>
+                <option value="caramel">Caramel Swirl</option>
+            </select>
         </div>
     </main>
 </body>
